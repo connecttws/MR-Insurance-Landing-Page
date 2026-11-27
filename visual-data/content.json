@@ -1,0 +1,66 @@
+{
+  "brand": {
+    "name": "M R Insurance Solutions",
+    "subtitle": "Business Insurance Advisory",
+    "whatsappDisplay": "97175 55964",
+    "whatsappDigits": "91971755964",
+    "email": "corporate.care@mrinsurancesolutions.in",
+    "pdfOverviewPath": "/assets/aistudio/MR_Insurance_Landing_Page_Business_Updated_48afdcf8.pdf"
+  },
+  "sections": [
+    "Navbar",
+    "HeroSection",
+    "CoverageExplorer",
+    "ProcessSection",
+    "WhyAndProofSection",
+    "QuoteBuilderSection",
+    "FaqSection",
+    "Footer"
+  ],
+  "hero": {
+    "headline": "Free, Honest Insurance Advice for Your Business: Group Mediclaim, Marine and Fire",
+    "description": "Tell us about your business. We compare options from all leading insurers for your team, your stock and your godown or factory, and we stand by you at claim time. Free consultation on WhatsApp. No spam calls.",
+    "primaryCta": "Get My Free Business Insurance Quote",
+    "secondaryCta": "Explore 3 Core Covers",
+    "vslChapters": [
+      { "id": "risks", "title": "Three Risks Every Business Faces", "duration": "0:00 – 0:45" },
+      { "id": "shortlist", "title": "Unbiased Multi-Insurer Shortlist", "duration": "0:45 – 1:30" },
+      { "id": "claims", "title": "Standing By You at Claim Time", "duration": "1:30 – 2:15" }
+    ],
+    "proofMetrics": [
+      { "value": "17 Years", "label": "of insurance experience" },
+      { "value": "3 Covers", "label": "Group Mediclaim, Marine, Fire" },
+      { "value": "All Leading", "label": "insurers compared for you" },
+      { "value": "Free", "label": "consultation on WhatsApp" }
+    ]
+  },
+  "coverageExplorer": {
+    "title": "What We Cover for Your Business",
+    "covers": [
+      { "id": "mediclaim", "title": "Group Mediclaim Policy", "riskProtected": "Health of the team" },
+      { "id": "marine", "title": "Marine Insurance", "riskProtected": "Goods in transit" },
+      { "id": "fire", "title": "Fire Insurance", "riskProtected": "Stock in godown or factory" }
+    ]
+  },
+  "process": {
+    "title": "How It Works: 3 Simple Steps",
+    "steps": [
+      "Tell us about your business",
+      "Get your shortlist",
+      "Policy and claim support"
+    ]
+  },
+  "whyAndProof": {
+    "title": "Why M R Insurance Solutions?",
+    "testimonialsTitle": "What Our Clients Say",
+    "partnersTitle": "Partnered with Leading Insurers"
+  },
+  "quoteBuilder": {
+    "title": "Get My Free Business Insurance Quote"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "count": 9
+  }
+}
+
