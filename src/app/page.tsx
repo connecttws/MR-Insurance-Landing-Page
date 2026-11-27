@@ -1,80 +1,75 @@
 'use client';
 
 import { useState } from 'react';
-import { Navbar } from '../components/Navbar';
-import { HeroSection } from '../components/HeroSection';
-import { CoverageExplorer } from '../components/CoverageExplorer';
-import { ProcessSection } from '../components/ProcessSection';
-import { WhyAndProofSection } from '../components/WhyAndProofSection';
-import { QuoteBuilderSection } from '../components/QuoteBuilderSection';
-import { FaqSection } from '../components/FaqSection';
-import { Footer } from '../components/Footer';
+import Header from '../components/Header';
+import Hero from '../components/Hero';
+import WhatWeCover from '../components/WhatWeCover';
+import Process from '../components/Process';
+import WhyChoose from '../components/WhyChoose';
+import Testimonials from '../components/Testimonials';
+import AboutPartners from '../components/AboutPartners';
+import FormSection from '../components/FormSection';
+import FAQ from '../components/FAQ';
+import Footer from '../components/Footer';
+import { COVERAGE_DATA, type CoverId } from '../data/insuranceData';
 import {
   createInitialQuoteForm,
   INITIAL_BLUEPRINT_SELECTION,
-  type BlueprintSelection,
   type QuoteFormState,
 } from '../utils/quoteLogic';
 
 export default function Home() {
-  const [blueprintSelection, setBlueprintSelection] = useState<BlueprintSelection>(
-    INITIAL_BLUEPRINT_SELECTION
-  );
   const [quoteForm, setQuoteForm] = useState<QuoteFormState>(() =>
     createInitialQuoteForm(INITIAL_BLUEPRINT_SELECTION)
   );
 
-  const scrollToSection = (sectionId: string) => {
-    const el = document.getElementById(sectionId);
+  const scrollToForm = () => {
+    const el = document.getElementById('apply-form');
     if (el) {
-      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      el.scrollIntoView({ behavior: 'smooth' });
     }
   };
 
-  const handleBlueprintChange = (next: BlueprintSelection) => {
-    setBlueprintSelection(next);
-    setQuoteForm((prev) => ({
-      ...prev,
-      covers: [...next.covers],
-      selectedOptionIds: [...next.selectedOptionIds],
-    }));
-  };
+  const handleToggleCover = (coverId: CoverId) => {
+    const coverDef = COVERAGE_DATA.find((c) => c.id === coverId);
+    if (!coverDef) return;
 
-  const handleQuoteFormChange = (next: QuoteFormState) => {
-    setQuoteForm(next);
-    setBlueprintSelection({
-      covers: [...next.covers],
-      selectedOptionIds: [...next.selectedOptionIds],
+    setQuoteForm((prev) => {
+      const exists = prev.covers.includes(coverId);
+      if (exists) {
+        const optionSet = new Set(coverDef.options.map((o) => o.id));
+        return {
+          ...prev,
+          covers: prev.covers.filter((id) => id !== coverId),
+          selectedOptionIds: prev.selectedOptionIds.filter((id) => !optionSet.has(id)),
+        };
+      }
+      const defaults = coverDef.options.filter((o) => o.defaultSelected).map((o) => o.id);
+      const fallback = defaults.length > 0 ? defaults : [coverDef.options[0].id];
+      return {
+        ...prev,
+        covers: [...prev.covers, coverId],
+        selectedOptionIds: Array.from(new Set([...prev.selectedOptionIds, ...fallback])),
+      };
     });
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-white text-[#1E1626]">
-      <Navbar onQuoteClick={() => scrollToSection('quote')} />
-
-      <main className="flex-1">
-        <HeroSection
-          onPrimaryCta={() => scrollToSection('quote')}
-          onExploreCoverage={() => scrollToSection('coverage')}
-        />
-
-        <CoverageExplorer
-          selection={blueprintSelection}
-          onSelectionChange={handleBlueprintChange}
-          onApplyBlueprintToQuote={() => scrollToSection('quote')}
-        />
-
-        <ProcessSection onStartQuote={() => scrollToSection('quote')} />
-
-        <WhyAndProofSection />
-
-        <QuoteBuilderSection form={quoteForm} onChange={handleQuoteFormChange} />
-
-        <FaqSection />
-      </main>
-
+    <main>
+      <Header onQuoteClick={scrollToForm} />
+      <Hero onOpenModal={scrollToForm} />
+      <WhatWeCover
+        selectedCovers={quoteForm.covers}
+        onToggleCover={handleToggleCover}
+        onQuoteClick={scrollToForm}
+      />
+      <Process onOpenModal={scrollToForm} />
+      <WhyChoose />
+      <Testimonials />
+      <AboutPartners onOpenModal={scrollToForm} />
+      <FormSection form={quoteForm} onChange={setQuoteForm} />
+      <FAQ />
       <Footer />
-    </div>
+    </main>
   );
 }
-

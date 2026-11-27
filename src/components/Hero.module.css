@@ -1,0 +1,331 @@
+.heroSection {
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background-color: var(--bg-main);
+  padding: 48px 0 72px;
+}
+
+.heroContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.brandEyebrow {
+  display: inline-block;
+  background-color: var(--primary-soft);
+  color: var(--primary);
+  border: 1px solid var(--primary-border);
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 0.85rem;
+  letter-spacing: 1.4px;
+  padding: 7px 18px;
+  border-radius: 50px;
+  margin-bottom: 20px;
+}
+
+.heroContent h1 {
+  font-size: 3.1rem;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 20px;
+  line-height: 1.18;
+  letter-spacing: -1px;
+  text-wrap: balance;
+}
+
+.titleMain {
+  display: block;
+}
+
+.highlight {
+  color: var(--accent);
+  display: inline;
+}
+
+/* VSL Video Box matching Money_Heights_Page */
+.videoContainerWrapper {
+  width: 100%;
+  max-width: 880px;
+  margin: 26px auto 32px;
+  padding: 12px;
+  background: var(--card-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-radius: 24px;
+  box-shadow: 0 20px 35px -10px rgba(74, 20, 107, 0.14);
+  border: 1px solid rgba(74, 20, 107, 0.18);
+  position: relative;
+}
+
+.videoContainerWrapper::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: 25px;
+  padding: 1px;
+  background: linear-gradient(135deg, rgba(204, 20, 27, 0.35), rgba(74, 20, 107, 0.25) 60%);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+.videoContainer {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  overflow: hidden;
+  background-color: var(--primary-dark);
+}
+
+.videoPlaceholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: linear-gradient(135deg, #4A146B 0%, #2A0B3F 100%);
+  position: relative;
+  cursor: pointer;
+}
+
+.videoPlaceholder::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(204, 20, 27, 0.18) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.playButton {
+  width: 84px;
+  height: 84px;
+  background-color: var(--accent);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  margin-bottom: 20px;
+  transition: all 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  z-index: 2;
+  box-shadow: var(--shadow-glow);
+}
+
+.playButton svg {
+  width: 32px;
+  height: 32px;
+  margin-left: 5px;
+}
+
+.videoPlaceholder:hover .playButton {
+  transform: scale(1.12);
+  background-color: var(--accent-hover);
+  box-shadow: 0 0 32px rgba(204, 20, 27, 0.6);
+}
+
+.videoLabel {
+  color: #ffffff;
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  font-weight: 700;
+  z-index: 2;
+  margin-bottom: 6px;
+}
+
+.videoSubLabel {
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 0.95rem;
+  z-index: 2;
+  max-width: 480px;
+}
+
+.heroSubtext {
+  font-size: 1.18rem;
+  color: var(--text-muted);
+  margin: 0 auto 28px;
+  max-width: 820px;
+  line-height: 1.7;
+  text-wrap: balance;
+}
+
+.heroSubtext strong {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.ctaGroup {
+  display: flex;
+  justify-content: center;
+  margin-top: 8px;
+}
+
+.heroCtaBtn {
+  font-size: 1.15rem;
+  padding: 18px 40px;
+}
+
+.featuresStrip {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-top: 22px;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.featureItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.featureCheck {
+  color: var(--accent);
+  font-weight: 800;
+}
+
+.featureWhatsapp {
+  color: var(--whatsapp);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.metricsGrid {
+  margin-top: 44px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  width: 100%;
+}
+
+.metricCard {
+  padding: 24px 18px;
+  text-align: center;
+}
+
+.metricValue {
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 6px;
+}
+
+.metricLabel {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* Decorative background orbs matching Money_Heights_Page */
+.glowOrb1,
+.glowOrb2 {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(95px);
+  z-index: 1;
+  opacity: 0.14;
+  pointer-events: none;
+}
+
+.glowOrb1 {
+  width: 450px;
+  height: 450px;
+  background-color: var(--primary);
+  top: -120px;
+  left: -120px;
+}
+
+.glowOrb2 {
+  width: 520px;
+  height: 520px;
+  background-color: var(--accent);
+  bottom: -120px;
+  right: -120px;
+}
+
+@media (max-width: 992px) {
+  .heroContent h1 {
+    font-size: 2.55rem;
+  }
+
+  .metricsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .heroSection {
+    padding: 28px 0 48px;
+  }
+
+  .heroContent h1 {
+    font-size: 2.05rem;
+    letter-spacing: -0.6px;
+  }
+
+  .heroSubtext {
+    font-size: 1.02rem;
+  }
+
+  .videoContainerWrapper {
+    padding: 6px;
+    border-radius: 16px;
+  }
+
+  .playButton {
+    width: 62px;
+    height: 62px;
+    margin-bottom: 12px;
+  }
+
+  .playButton svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .videoLabel {
+    font-size: 1rem;
+  }
+
+  .videoSubLabel {
+    font-size: 0.82rem;
+  }
+
+  .heroCtaBtn {
+    width: 100%;
+    padding: 16px 24px;
+    font-size: 1.02rem;
+  }
+
+  .metricsGrid {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .metricCard {
+    padding: 18px 12px;
+  }
+
+  .metricValue {
+    font-size: 1.35rem;
+  }
+}

@@ -1,57 +1,24 @@
 {
   "theme": {
+    "reference": "Money_Heights_Page (CSS Modules + Glassmorphism + Pill CTAs)",
     "colors": {
-      "brand": {
-        "plum": "#4A146B",
-        "plumDeep": "#350C4F",
-        "plumDarkBg": "#2A0B3F",
-        "plumCardBg": "#391254",
-        "plumSoft": "#F7F3FA",
-        "plumBorder": "#E5D9EE",
-        "plumBorderStrong": "#DFD0EC",
-        "crimson": "#CC141B",
-        "crimsonHover": "#A80E14",
-        "marineBlue": "#0F4C81",
-        "whatsappGreen": "#15803D"
-      },
-      "surface": {
-        "base": "#FFFFFF",
-        "tinted": "#FAF8FC",
-        "mediclaimTint": "#F7F3FA",
-        "marineTint": "#F2F6FA",
-        "fireTint": "#FDF4F4"
-      },
-      "text": {
-        "ink": "#1E1626",
-        "body": "#43394D",
-        "muted": "#584D63",
-        "subtle": "#6B5D7A",
-        "inverse": "#FFFFFF"
-      }
+      "primary": "#4A146B",
+      "primaryLight": "#350C4F",
+      "primaryDark": "#2A0B3F",
+      "primarySoft": "#F5EFFA",
+      "primaryBorder": "#E5D9EE",
+      "accent": "#CC141B",
+      "accentHover": "#A80E14",
+      "accentLight": "#FEE2E2",
+      "bgMain": "#FAF8FC",
+      "bgSecondary": "#F3EDF8",
+      "textMain": "#1E1626",
+      "textMuted": "#584D63",
+      "whatsapp": "#15803D"
     },
     "typography": {
-      "fonts": {
-        "display": "Plus Jakarta Sans, system-ui, -apple-system, sans-serif",
-        "sans": "DM Sans, system-ui, -apple-system, sans-serif",
-        "mono": "IBM Plex Mono, ui-monospace, SFMono-Regular, monospace"
-      },
-      "scale": {
-        "heroTitle": "clamp(2.15rem, 3.6vw, 3.35rem)",
-        "sectionTitle": "clamp(1.75rem, 2.8vw, 2.35rem)",
-        "subTitle": "clamp(1.65rem, 2.5vw, 2.15rem)"
-      }
-    },
-    "components": {
-      "container": "max-w-[1200px] mx-auto px-4 sm:px-6",
-      "button": {
-        "primary": "bg-[#CC141B] hover:bg-[#A80E14] text-white font-semibold rounded-lg",
-        "secondary": "bg-[#F7F3FA] hover:bg-[#EFE7F5] text-[#4A146B] border border-[#DFD0EC] font-semibold rounded-lg",
-        "whatsapp": "bg-[#15803D] hover:bg-[#166534] text-white font-semibold rounded-lg"
-      },
-      "card": {
-        "standard": "rounded-xl bg-white border border-[#E5D9EE] p-6"
-      }
+      "heading": "Outfit, system-ui, sans-serif",
+      "body": "Inter, system-ui, sans-serif"
     }
   }
 }
-

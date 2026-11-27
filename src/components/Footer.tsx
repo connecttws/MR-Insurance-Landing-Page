@@ -1,109 +1,115 @@
-import { FileText, Mail, MessageCircle } from 'lucide-react';
 import { BRAND_CONTACT } from '../data/insuranceData';
 import { buildWhatsAppUrl } from '../utils/quoteLogic';
+import styles from './Footer.module.css';
 
-export function Footer() {
+export default function Footer() {
   const whatsAppHref = buildWhatsAppUrl(
     `Hello ${BRAND_CONTACT.brandName}, I would like to discuss business insurance options.`
   );
 
   return (
-    <footer className="bg-white py-12">
-      <div className="max-w-[1200px] mx-auto px-4 sm:px-6">
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-[#E5D9EE]">
-          <div className="md:col-span-5">
-            <p className="font-display text-lg font-extrabold text-[#4A146B] tracking-tight">
-              {BRAND_CONTACT.brandName}
-            </p>
-            <p className="mt-2 text-sm text-[#584D63] leading-relaxed max-w-sm">
-              17 years of honest, client-first corporate and business insurance advisory for Group
-              Mediclaim, Marine, and Fire protection.
+    <footer className={styles.footer}>
+      <div className="container">
+        <div className={styles.footerGrid}>
+          {/* Brand Col */}
+          <div className={styles.brandCol}>
+            <a href="#top" className={styles.logo}>
+              M R <span className={styles.logoAccent}>Insurance Solutions</span>
+            </a>
+            <span className={styles.subBrand}>17 Years · Corporate &amp; Business Insurance Advisory</span>
+            <p className={styles.brandDesc}>
+              Free, honest insurance advice for your business: Group Mediclaim, Marine and Fire. We
+              compare leading insurers and stand by you at claim time.
             </p>
           </div>
 
-          <div className="md:col-span-3">
-            <h2 className="text-xs font-semibold text-[#4A146B] tracking-wide mb-3">
-              Navigation
-            </h2>
-            <ul className="space-y-2 text-sm text-[#4A3F55]">
-              <li>
-                <a href="#coverage" className="hover:text-[#4A146B] hover:underline underline-offset-4">
-                  What We Cover
-                </a>
+          {/* Quick Links */}
+          <div>
+            <h4 className={styles.colTitle}>Navigation</h4>
+            <ul className={styles.linkList}>
+              <li className={styles.linkItem}>
+                <a href="#what-we-cover">What We Cover</a>
               </li>
-              <li>
-                <a href="#how-it-works" className="hover:text-[#4A146B] hover:underline underline-offset-4">
-                  How It Works
-                </a>
+              <li className={styles.linkItem}>
+                <a href="#how-it-works">How It Works</a>
               </li>
-              <li>
-                <a href="#why-us" className="hover:text-[#4A146B] hover:underline underline-offset-4">
-                  Why M R Insurance Solutions
-                </a>
+              <li className={styles.linkItem}>
+                <a href="#why-us">Why M R Insurance Solutions</a>
               </li>
-              <li>
-                <a href="#quote" className="hover:text-[#4A146B] hover:underline underline-offset-4">
-                  Get Free Quote
-                </a>
-              </li>
-              <li>
-                <a href="#faq" className="hover:text-[#4A146B] hover:underline underline-offset-4">
-                  Frequently Asked Questions
-                </a>
+              <li className={styles.linkItem}>
+                <a href="#apply-form">Get Free Quote</a>
               </li>
             </ul>
           </div>
 
-          <div className="md:col-span-4">
-            <h2 className="text-xs font-semibold text-[#4A146B] tracking-wide mb-3">
-              Direct Advisory Desk
-            </h2>
-            <ul className="space-y-2.5 text-sm text-[#1E1626]">
-              <li>
-                <a
-                  href={whatsAppHref}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 font-medium text-[#15803D] hover:underline underline-offset-4"
-                >
-                  <MessageCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
-                  <span className="font-mono tabular-nums">WhatsApp: {BRAND_CONTACT.whatsappDisplay}</span>
-                </a>
+          {/* Core Covers */}
+          <div>
+            <h4 className={styles.colTitle}>Business Covers</h4>
+            <ul className={styles.linkList}>
+              <li className={styles.linkItem}>
+                <a href="#what-we-cover">Group Mediclaim (GMC / GPA / GTL)</a>
               </li>
-              <li>
-                <a
-                  href={`mailto:${BRAND_CONTACT.email}`}
-                  className="inline-flex items-center gap-2 text-[#4A146B] hover:underline underline-offset-4 break-all"
-                >
-                  <Mail className="w-4 h-4 shrink-0" aria-hidden="true" />
-                  <span>{BRAND_CONTACT.email}</span>
-                </a>
+              <li className={styles.linkItem}>
+                <a href="#what-we-cover">Marine Insurance &amp; STOP</a>
               </li>
-              <li className="pt-1">
-                <a
-                  href={BRAND_CONTACT.pdfPath}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-xs font-semibold text-[#584D63] hover:text-[#4A146B] hover:underline underline-offset-4"
-                >
-                  <FileText className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
-                  <span>View Business Insurance Overview PDF</span>
-                </a>
+              <li className={styles.linkItem}>
+                <a href="#what-we-cover">Fire &amp; Factory Insurance</a>
+              </li>
+              <li className={styles.linkItem}>
+                <a href="#faq">Frequently Asked Questions</a>
               </li>
             </ul>
+          </div>
+
+          {/* Contact Details */}
+          <div>
+            <h4 className={styles.colTitle}>Direct Advisory Desk</h4>
+            <div className={styles.contactList}>
+              <div className={styles.contactItem}>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+                <a href={whatsAppHref} target="_blank" rel="noopener noreferrer">
+                  WhatsApp: {BRAND_CONTACT.whatsappDisplay}
+                </a>
+              </div>
+              <div className={styles.contactItem}>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+                <a href={`mailto:${BRAND_CONTACT.email}`}>{BRAND_CONTACT.email}</a>
+              </div>
+              <div className={styles.contactItem}>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                  <polyline points="14 2 14 8 20 8" />
+                </svg>
+                <a href={BRAND_CONTACT.pdfPath} target="_blank" rel="noopener noreferrer">
+                  Business Insurance Overview (PDF)
+                </a>
+              </div>
+            </div>
           </div>
         </div>
 
-        <div className="pt-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs text-[#6B5D7A]">
-          <p>
-            © {new Date().getFullYear()} {BRAND_CONTACT.brandName}. Business Insurance Advisory.
-          </p>
-          <p>
-            Coverage terms and claim approvals are subject to insurer policy terms and conditions.
-          </p>
+        <div className={styles.disclaimerBox}>
+          <strong>Advisory Notice:</strong> Advice, comparison, and your shortlist are free. You pay
+          only the insurer&apos;s premium if you decide to buy, and premiums are set directly by the
+          insurer. Claim approval is the insurer&apos;s decision as per policy terms.
+        </div>
+
+        <div className={styles.divider} />
+
+        <div className={styles.bottomBar}>
+          <div>© {new Date().getFullYear()} {BRAND_CONTACT.brandName}. All rights reserved.</div>
+          <div className={styles.bottomLinks}>
+            <span>WhatsApp: {BRAND_CONTACT.whatsappDisplay}</span>
+            <span className={styles.dot}>•</span>
+            <span>No Spam Calls</span>
+          </div>
         </div>
       </div>
     </footer>
   );
 }
-
