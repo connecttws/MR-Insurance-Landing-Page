@@ -1,0 +1,118 @@
+.section {
+  background-color: var(--bg-main);
+}
+
+.title {
+  font-size: 2.75rem;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 14px;
+  letter-spacing: -1px;
+}
+
+.subtitle {
+  font-size: 1.15rem;
+  color: var(--text-muted);
+  margin-bottom: 50px;
+  line-height: 1.6;
+}
+
+.testimonialGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+  gap: 28px;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.testimonialCard {
+  padding: 36px 28px;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  position: relative;
+  background: var(--card-bg);
+  border-radius: 22px;
+}
+
+.testimonialCard::before {
+  content: '”';
+  position: absolute;
+  top: 16px;
+  right: 26px;
+  font-size: 5.5rem;
+  color: rgba(74, 20, 107, 0.09);
+  font-family: serif;
+  line-height: 1;
+}
+
+.testimonialCard:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+  border-color: rgba(204, 20, 27, 0.3);
+}
+
+.stars {
+  color: #F59E0B;
+  font-size: 1.35rem;
+  margin-bottom: 20px;
+  letter-spacing: 4px;
+}
+
+.quote {
+  font-size: 1.06rem;
+  font-style: italic;
+  color: var(--text-main);
+  line-height: 1.75;
+  flex-grow: 1;
+  margin-bottom: 26px;
+  position: relative;
+  z-index: 1;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.avatar {
+  width: 48px;
+  height: 48px;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1.15rem;
+  font-family: var(--font-heading);
+  flex-shrink: 0;
+}
+
+.name {
+  font-size: 1.05rem;
+  color: var(--primary);
+  margin-bottom: 3px;
+}
+
+.location {
+  font-size: 0.86rem;
+  color: var(--text-muted);
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 2rem;
+  }
+  .subtitle {
+    margin-bottom: 28px;
+  }
+  .testimonialCard {
+    padding: 24px 20px;
+  }
+  .testimonialGrid {
+    gap: 16px;
+  }
+}

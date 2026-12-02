@@ -6,15 +6,21 @@ export default function Testimonials() {
     <section className={`section ${styles.section}`}>
       <div className="container">
         <div className="text-center">
-          <h2 className={styles.title}>What Our Clients Say</h2>
-          <p className={styles.subtitle}>
-            Real feedback from clients who trusted M R Insurance Solutions with their coverage decisions.
+          <div className="section-kicker">Client feedback</div>
+          <h2 className="section-title">What our clients say</h2>
+          <p className="section-subtitle">
+            Feedback from clients who trusted us with their coverage decisions.
           </p>
         </div>
 
         <div className={styles.testimonialGrid}>
-          {TESTIMONIALS.map((review, index) => (
-            <div key={index} className={`glass-card ${styles.testimonialCard}`}>
+          {TESTIMONIALS.map((review) => (
+            <div
+              key={review.author}
+              className={`glass-card ${styles.testimonialCard} ${
+                review.featured ? styles.featuredCard : ''
+              }`}
+            >
               <div className={styles.stars} aria-label="5 out of 5 stars">
                 ★★★★★
               </div>

@@ -1,80 +1,88 @@
 .footer {
   background-color: var(--primary-dark);
   color: #ffffff;
-  padding: 70px 0 36px;
+  padding: 64px 0 96px;
   border-top: 1px solid rgba(255, 255, 255, 0.12);
 }
 
 .footerGrid {
   display: grid;
-  grid-template-columns: 2fr 1fr 1.2fr 1.5fr;
-  gap: 38px;
-  margin-bottom: 44px;
+  grid-template-columns: 1.4fr 0.85fr 1fr 1.25fr;
+  gap: 34px;
+  margin-bottom: 36px;
 }
 
 .brandCol {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  align-items: flex-start;
+  gap: 10px;
 }
 
-.logo {
-  font-size: 1.55rem;
-  font-weight: 800;
-  font-family: var(--font-heading);
-  letter-spacing: -0.5px;
+.logoBadge {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 8px 14px;
+  display: inline-block;
+  margin-bottom: 4px;
+}
+
+.logoImg {
+  height: 58px;
+  width: auto;
+  display: block;
+}
+
+.brandTagline {
+  font-weight: 700;
   color: #ffffff;
-  text-decoration: none;
-}
-
-.logoAccent {
-  color: #FCA5A5;
-}
-
-.subBrand {
-  font-size: 0.82rem;
-  color: #E9D5FF;
-  font-weight: 600;
-  letter-spacing: 0.4px;
-  text-transform: uppercase;
+  font-size: 0.96rem;
 }
 
 .brandDesc {
   color: #D8CBE5;
-  font-size: 0.94rem;
+  font-size: 0.9rem;
   line-height: 1.65;
 }
 
+.irdaiBadge {
+  display: inline-block;
+  margin-top: 4px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  padding: 6px 14px;
+  border-radius: 99px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
 .colTitle {
-  font-size: 1.08rem;
+  font-size: 1.05rem;
   font-weight: 700;
   color: #ffffff;
-  margin-bottom: 16px;
+  margin-bottom: 14px;
   font-family: var(--font-heading);
 }
 
 .colTitle::after {
   content: '';
   display: block;
-  width: 30px;
+  width: 28px;
   height: 2px;
   background-color: var(--accent);
-  margin-top: 8px;
+  margin-top: 7px;
 }
 
 .linkList {
   list-style: none;
-  padding: 0;
-  margin: 0;
   display: flex;
   flex-direction: column;
-  gap: 11px;
+  gap: 9px;
 }
 
 .linkItem a {
   color: #D8CBE5;
-  font-size: 0.92rem;
-  text-decoration: none;
+  font-size: 0.9rem;
   transition: all 0.2s ease;
 }
 
@@ -86,87 +94,100 @@
 .contactList {
   display: flex;
   flex-direction: column;
-  gap: 15px;
+  gap: 10px;
 }
 
 .contactItem {
-  display: flex;
-  gap: 10px;
-  align-items: flex-start;
   color: #D8CBE5;
-  font-size: 0.9rem;
-  line-height: 1.5;
+  font-size: 0.89rem;
+  line-height: 1.55;
   word-break: break-word;
 }
 
-.contactItem svg {
-  flex-shrink: 0;
-  margin-top: 3px;
-  color: #FCA5A5;
-}
-
 .contactItem a {
-  color: #F3E8FF;
-  text-decoration: none;
+  color: #ffffff;
+  font-weight: 600;
 }
 
 .contactItem a:hover {
-  color: #ffffff;
   text-decoration: underline;
 }
 
+.quoteBtnWrap {
+  margin-top: 8px;
+}
+
+.footerCta {
+  padding: 10px 20px;
+  font-size: 0.88rem;
+}
+
 .disclaimerBox {
-  background-color: rgba(255, 255, 255, 0.06);
+  background-color: rgba(255, 255, 255, 0.07);
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 12px;
-  padding: 18px 20px;
-  margin-bottom: 36px;
+  padding: 16px 18px;
+  margin-bottom: 24px;
   font-size: 0.85rem;
-  color: #D8CBE5;
+  color: #E2D6EE;
   line-height: 1.6;
 }
 
 .divider {
   height: 1px;
   background-color: rgba(255, 255, 255, 0.14);
-  margin-bottom: 24px;
+  margin-bottom: 20px;
 }
 
 .bottomBar {
   display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 16px;
+  flex-direction: column;
+  gap: 8px;
   color: #C4B1D9;
-  font-size: 0.86rem;
+  font-size: 0.82rem;
+  line-height: 1.6;
 }
 
-.bottomLinks {
-  display: flex;
-  align-items: center;
-  gap: 14px;
+.legalNotice {
+  color: #C4B1D9;
 }
 
-.dot {
-  color: #8A71A6;
+.copyright a {
+  color: #ffffff;
+  text-decoration: underline;
 }
 
-@media (max-width: 992px) {
+.floatingWa {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 40;
+  background-color: var(--whatsapp);
+  color: #ffffff;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 13px 22px;
+  border-radius: 99px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
+  transition: all 0.2s ease;
+}
+
+.floatingWa:hover {
+  background-color: var(--whatsapp-hover);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 960px) {
   .footerGrid {
     grid-template-columns: 1fr 1fr;
-    gap: 32px;
+    gap: 28px;
   }
 }
 
 @media (max-width: 600px) {
   .footerGrid {
     grid-template-columns: 1fr;
-    gap: 28px;
-  }
-
-  .bottomBar {
-    flex-direction: column;
-    text-align: center;
+    gap: 24px;
   }
 }

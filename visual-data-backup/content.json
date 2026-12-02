@@ -1,0 +1,25 @@
+{
+  "brand": {
+    "name": "M R Insurance Solutions",
+    "heroTitle": "Free, Honest Insurance Advice for Your Business: Group Mediclaim, Marine and Fire",
+    "vslSlotLabel": "VSL Video: place the video here",
+    "heroSubtext": "Tell us about your business. We compare options from all leading insurers for your team, your stock and your godown or factory, and we stand by you at claim time. Free consultation on WhatsApp. No spam calls.",
+    "primaryCta": "Get My Free Business Insurance Quote",
+    "whatsapp": "97175 55964",
+    "email": "corporate.care@mrinsurancesolutions.in"
+  },
+  "metrics": [
+    { "value": "17 Years", "label": "of insurance experience" },
+    { "value": "3 Covers", "label": "Group Mediclaim, Marine, Fire" },
+    { "value": "All Leading", "label": "insurers compared for you" },
+    { "value": "Free", "label": "consultation on WhatsApp" }
+  ],
+  "coversTitle": "What We Cover for Your Business",
+  "coversSubtitle": "Three risks worry every business owner: the health of the team, the stock in the godown and the goods in transit. We help you cover all three in one place.",
+  "processTitle": "How It Works: 3 Simple Steps",
+  "whyTitle": "Why M R Insurance Solutions?",
+  "whySubtitle": "Built differently. Backed by 17 years of experience.",
+  "testimonialsTitle": "What Our Clients Say",
+  "partnersTitle": "Partnered with Leading Insurers",
+  "faqTitle": "Frequently Asked Questions"
+}

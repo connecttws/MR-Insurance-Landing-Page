@@ -1,0 +1,24 @@
+{
+  "theme": {
+    "reference": "Money_Heights_Page (CSS Modules + Glassmorphism + Pill CTAs)",
+    "colors": {
+      "primary": "#4A146B",
+      "primaryLight": "#350C4F",
+      "primaryDark": "#2A0B3F",
+      "primarySoft": "#F5EFFA",
+      "primaryBorder": "#E5D9EE",
+      "accent": "#CC141B",
+      "accentHover": "#A80E14",
+      "accentLight": "#FEE2E2",
+      "bgMain": "#FAF8FC",
+      "bgSecondary": "#F3EDF8",
+      "textMain": "#1E1626",
+      "textMuted": "#584D63",
+      "whatsapp": "#15803D"
+    },
+    "typography": {
+      "heading": "Outfit, system-ui, sans-serif",
+      "body": "Inter, system-ui, sans-serif"
+    }
+  }
+}

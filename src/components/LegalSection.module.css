@@ -1,0 +1,24 @@
+.legalSection {
+  background-color: #ffffff;
+  border-top: 1px solid var(--primary-border);
+  padding: 44px 0;
+}
+
+.headingFirst {
+  font-size: 1.18rem;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+.heading {
+  font-size: 1.18rem;
+  color: var(--primary);
+  margin: 22px 0 8px;
+  scroll-margin-top: 84px;
+}
+
+.body {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  line-height: 1.68;
+}

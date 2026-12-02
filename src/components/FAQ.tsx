@@ -15,10 +15,10 @@ export default function FAQ() {
     <section className={`section ${styles.section}`} id="faq">
       <div className="container">
         <div className="text-center">
-          <h2 className={styles.title}>Frequently Asked Questions</h2>
-          <p className={styles.subtitle}>
-            Clear answers about consultation fees, spam-free communication, policy scope, and claim
-            support.
+          <div className="section-kicker">FAQ</div>
+          <h2 className="section-title">Questions HR and finance heads ask us</h2>
+          <p className="section-subtitle">
+            Straight answers on process, fees, servicing and claims.
           </p>
         </div>
 
@@ -34,7 +34,7 @@ export default function FAQ() {
                 <div className={styles.questionWrapper}>
                   <h4 className={styles.question}>{faq.question}</h4>
                   <div className={styles.icon} aria-hidden="true">
-                    {isOpen ? '−' : '+'}
+                    {isOpen ? '–' : '+'}
                   </div>
                 </div>
                 <div className={styles.answerWrapper}>

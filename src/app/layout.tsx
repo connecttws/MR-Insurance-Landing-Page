@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Inter, Outfit } from 'next/font/google';
+import { Inter, Outfit, Playfair_Display } from 'next/font/google';
 import './globals.css';
 
 const inter = Inter({
@@ -12,21 +12,28 @@ const outfit = Outfit({
   subsets: ['latin'],
 });
 
+const playfair = Playfair_Display({
+  variable: '--font-playfair',
+  subsets: ['latin'],
+  weight: ['600'],
+  style: ['italic'],
+});
+
 export const metadata: Metadata = {
-  title: 'M R Insurance Solutions — Free, Honest Business Insurance Advice',
+  title: 'M R Insurance Solutions — Corporate & Business Insurance Advisory',
   description:
-    'Free, honest business insurance advice for Group Mediclaim, Marine, and Fire insurance. Compare options from all leading insurers on WhatsApp. No spam calls.',
+    'Group Mediclaim, GPA, GTL, Marine and Fire insurance for businesses. Multi-insurer comparison, renewal negotiation, endorsements and claim support. 19+ years of experience.',
   openGraph: {
-    title: 'M R Insurance Solutions — Business Insurance Advisory',
+    title: 'M R Insurance Solutions — Corporate & Business Insurance Advisory',
     description:
-      'Compare Group Mediclaim, Marine, and Fire insurance across all leading insurers with 17 years of corporate advisory experience. Free consultation on WhatsApp.',
+      'Group Mediclaim, GPA, GTL, Marine and Fire insurance for businesses. Multi-insurer comparison, renewal negotiation, endorsements and claim support. 19+ years of experience.',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'M R Insurance Solutions — Business Insurance Advisory',
+    title: 'M R Insurance Solutions — Corporate & Business Insurance Advisory',
     description:
-      'Compare Group Mediclaim, Marine, and Fire insurance across all leading insurers with 17 years of experience. Free consultation on WhatsApp.',
+      'Group Mediclaim, GPA, GTL, Marine and Fire insurance for businesses. Multi-insurer comparison, renewal negotiation, endorsements and claim support. 19+ years of experience.',
   },
 };
 
@@ -37,7 +44,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${inter.variable} ${outfit.variable}`}>
+      <body className={`${inter.variable} ${outfit.variable} ${playfair.variable}`}>
         {children}
       </body>
     </html>

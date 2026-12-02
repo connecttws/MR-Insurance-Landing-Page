@@ -1,11 +1,11 @@
 {
   "theme": {
-    "reference": "Money_Heights_Page (CSS Modules + Glassmorphism + Pill CTAs)",
+    "reference": "MR-Insurance-Landing-Page (CSS Modules + Glassmorphism + Pill CTAs)",
     "colors": {
       "primary": "#4A146B",
       "primaryLight": "#350C4F",
       "primaryDark": "#2A0B3F",
-      "primarySoft": "#F5EFFA",
+      "primarySoft": "#F6EFFA",
       "primaryBorder": "#E5D9EE",
       "accent": "#CC141B",
       "accentHover": "#A80E14",
@@ -14,11 +14,14 @@
       "bgSecondary": "#F3EDF8",
       "textMain": "#1E1626",
       "textMuted": "#584D63",
-      "whatsapp": "#15803D"
+      "whatsapp": "#15803D",
+      "whatsappHover": "#166534",
+      "whatsappLight": "#DCFCE7"
     },
     "typography": {
       "heading": "Outfit, system-ui, sans-serif",
-      "body": "Inter, system-ui, sans-serif"
+      "body": "Inter, system-ui, sans-serif",
+      "slogan": "Playfair Display, Georgia, serif"
     }
   }
 }

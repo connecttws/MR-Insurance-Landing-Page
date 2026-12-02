@@ -1,34 +1,16 @@
 .section {
-  background-color: #ffffff;
-  scroll-margin-top: 80px;
-}
-
-.title {
-  font-size: 2.75rem;
-  font-weight: 800;
-  color: var(--primary);
-  margin-bottom: 14px;
-  letter-spacing: -1px;
-}
-
-.subtitle {
-  font-size: 1.15rem;
-  color: var(--text-muted);
-  margin: 0 auto 48px;
-  max-width: 740px;
-  line-height: 1.65;
+  background-color: var(--bg-main);
+  scroll-margin-top: 84px;
 }
 
 .coverGrid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 26px;
-  max-width: 1120px;
-  margin: 0 auto;
+  gap: 24px;
 }
 
 .coverCard {
-  padding: 32px 26px;
+  padding: 30px 26px;
   display: flex;
   flex-direction: column;
   text-align: left;
@@ -50,23 +32,24 @@
   margin-bottom: 18px;
 }
 
-.checkIcon {
+.coverIcon {
   flex-shrink: 0;
-  width: 40px;
-  height: 40px;
-  background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
-  border-radius: 50%;
+  width: 46px;
+  height: 46px;
+  background-color: var(--primary-soft);
+  color: var(--primary);
+  border: 1px solid var(--primary-border);
+  border-radius: 12px;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 4px 12px rgba(74, 20, 107, 0.24);
 }
 
 .riskTag {
   background-color: var(--primary-soft);
   color: var(--primary);
   font-weight: 700;
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   padding: 5px 12px;
   border-radius: 30px;
   text-transform: uppercase;
@@ -74,10 +57,10 @@
 }
 
 .coverTitle {
-  font-size: 1.38rem;
+  font-size: 1.35rem;
   font-weight: 800;
   color: var(--primary);
-  margin-bottom: 16px;
+  margin-bottom: 14px;
 }
 
 .bulletList {
@@ -86,14 +69,14 @@
   margin: 0 0 24px 0;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 10px;
   flex-grow: 1;
 }
 
 .bulletList li {
   position: relative;
   padding-left: 18px;
-  font-size: 0.96rem;
+  font-size: 0.95rem;
   color: var(--text-muted);
   line-height: 1.6;
 }
@@ -111,13 +94,13 @@
 
 .selectBtn {
   width: 100%;
-  padding: 12px 16px;
+  padding: 11px 16px;
   border-radius: 50px;
   border: 1.5px solid var(--primary);
   background: transparent;
   color: var(--primary);
   font-weight: 700;
-  font-size: 0.92rem;
+  font-size: 0.9rem;
   cursor: pointer;
   transition: all 0.2s ease;
 }
@@ -135,52 +118,14 @@
   background: var(--primary-light);
 }
 
-.bottomCallout {
-  margin: 44px auto 0;
-  max-width: 1120px;
-  background-color: var(--bg-main);
-  border: 1px solid var(--card-border);
-  border-left: 4px solid var(--accent);
-  padding: 22px 26px;
-  border-radius: 14px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  font-size: 0.98rem;
-  color: var(--text-muted);
-  line-height: 1.6;
+.ctaWrapper {
+  margin-top: 36px;
+  text-align: center;
 }
 
-.bottomCallout strong {
-  color: var(--primary);
-}
-
-.calloutBtn {
-  padding: 12px 24px;
-  font-size: 0.95rem;
-  white-space: nowrap;
-  flex-shrink: 0;
-}
-
-@media (max-width: 992px) {
+@media (max-width: 960px) {
   .coverGrid {
     grid-template-columns: 1fr;
     gap: 18px;
-  }
-
-  .bottomCallout {
-    flex-direction: column;
-    text-align: center;
-  }
-
-  .calloutBtn {
-    width: 100%;
-  }
-}
-
-@media (max-width: 640px) {
-  .title {
-    font-size: 2rem;
   }
 }

@@ -4,7 +4,7 @@
   align-items: center;
   overflow: hidden;
   background-color: var(--bg-main);
-  padding: 48px 0 72px;
+  padding: 52px 0 70px;
 }
 
 .heroContainer {
@@ -25,18 +25,19 @@
   border: 1px solid var(--primary-border);
   font-family: var(--font-heading);
   font-weight: 800;
-  font-size: 0.85rem;
+  font-size: 0.82rem;
   letter-spacing: 1.4px;
+  text-transform: uppercase;
   padding: 7px 18px;
   border-radius: 50px;
   margin-bottom: 20px;
 }
 
 .heroContent h1 {
-  font-size: 3.1rem;
+  font-size: 3rem;
   font-weight: 800;
   color: var(--primary);
-  margin-bottom: 20px;
+  margin-bottom: 18px;
   line-height: 1.18;
   letter-spacing: -1px;
   text-wrap: balance;
@@ -51,11 +52,55 @@
   display: inline;
 }
 
-/* VSL Video Box matching Money_Heights_Page */
+.heroSubtext {
+  font-size: 1.15rem;
+  color: var(--text-muted);
+  margin: 0 auto 24px;
+  max-width: 760px;
+  line-height: 1.7;
+  text-wrap: balance;
+}
+
+.slogan {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin: 0 auto 28px;
+  max-width: 760px;
+}
+
+.slogan::before,
+.slogan::after {
+  content: '';
+  height: 1px;
+  flex: 1;
+  background: linear-gradient(90deg, transparent, var(--primary-border));
+}
+
+.slogan::after {
+  transform: scaleX(-1);
+}
+
+.slogan p {
+  font-family: var(--font-slogan);
+  font-style: italic;
+  font-weight: 600;
+  font-size: 1.95rem;
+  line-height: 1.25;
+  color: var(--primary);
+  margin: 0;
+  letter-spacing: 0.2px;
+}
+
+.sloganHighlight {
+  color: var(--accent);
+}
+
 .videoContainerWrapper {
   width: 100%;
   max-width: 880px;
-  margin: 26px auto 32px;
+  margin: 0 auto 30px;
   padding: 12px;
   background: var(--card-bg);
   backdrop-filter: blur(16px);
@@ -88,6 +133,15 @@
   background-color: var(--primary-dark);
 }
 
+.videoFrame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  background: #000;
+}
+
 .videoPlaceholder {
   width: 100%;
   height: 100%;
@@ -98,7 +152,6 @@
   padding: 24px;
   background: linear-gradient(135deg, #4A146B 0%, #2A0B3F 100%);
   position: relative;
-  cursor: pointer;
 }
 
 .videoPlaceholder::after {
@@ -118,7 +171,7 @@
   align-items: center;
   justify-content: center;
   color: #ffffff;
-  margin-bottom: 20px;
+  margin-bottom: 18px;
   transition: all 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
   z-index: 2;
   box-shadow: var(--shadow-glow);
@@ -130,12 +183,6 @@
   margin-left: 5px;
 }
 
-.videoPlaceholder:hover .playButton {
-  transform: scale(1.12);
-  background-color: var(--accent-hover);
-  box-shadow: 0 0 32px rgba(204, 20, 27, 0.6);
-}
-
 .videoLabel {
   color: #ffffff;
   font-family: var(--font-heading);
@@ -143,38 +190,51 @@
   font-weight: 700;
   z-index: 2;
   margin-bottom: 6px;
+  max-width: 520px;
 }
 
 .videoSubLabel {
   color: rgba(255, 255, 255, 0.78);
-  font-size: 0.95rem;
-  z-index: 2;
-  max-width: 480px;
-}
-
-.heroSubtext {
-  font-size: 1.18rem;
-  color: var(--text-muted);
-  margin: 0 auto 28px;
-  max-width: 820px;
-  line-height: 1.7;
-  text-wrap: balance;
-}
-
-.heroSubtext strong {
-  color: var(--primary);
+  font-size: 0.82rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
   font-weight: 700;
+  z-index: 2;
 }
 
 .ctaGroup {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
-  margin-top: 8px;
+  align-items: center;
+  gap: 14px;
+  margin-top: 4px;
 }
 
 .heroCtaBtn {
-  font-size: 1.15rem;
-  padding: 18px 40px;
+  font-size: 1.08rem;
+  padding: 16px 34px;
+}
+
+.whatsappCtaBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 28px;
+  border-radius: 50px;
+  border: 1.5px solid var(--whatsapp);
+  background-color: #ffffff;
+  color: var(--whatsapp);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.02rem;
+  transition: all 0.25s ease;
+}
+
+.whatsappCtaBtn:hover {
+  background-color: var(--whatsapp);
+  color: #ffffff;
+  transform: translateY(-2px);
 }
 
 .featuresStrip {
@@ -196,19 +256,12 @@
 }
 
 .featureCheck {
-  color: var(--accent);
+  color: var(--whatsapp);
   font-weight: 800;
 }
 
-.featureWhatsapp {
-  color: var(--whatsapp);
-  font-weight: 700;
-  text-decoration: underline;
-  text-underline-offset: 4px;
-}
-
 .metricsGrid {
-  margin-top: 44px;
+  margin-top: 42px;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 18px;
@@ -216,13 +269,13 @@
 }
 
 .metricCard {
-  padding: 24px 18px;
+  padding: 24px 16px;
   text-align: center;
 }
 
 .metricValue {
   font-family: var(--font-heading);
-  font-size: 1.75rem;
+  font-size: 1.48rem;
   font-weight: 800;
   color: var(--primary);
   margin-bottom: 6px;
@@ -235,7 +288,6 @@
   line-height: 1.4;
 }
 
-/* Decorative background orbs matching Money_Heights_Page */
 .glowOrb1,
 .glowOrb2 {
   position: absolute;
@@ -264,68 +316,55 @@
 
 @media (max-width: 992px) {
   .heroContent h1 {
-    font-size: 2.55rem;
+    font-size: 2.45rem;
   }
-
   .metricsGrid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
-@media (max-width: 576px) {
+@media (max-width: 640px) {
   .heroSection {
-    padding: 28px 0 48px;
+    padding: 32px 0 48px;
   }
-
   .heroContent h1 {
-    font-size: 2.05rem;
+    font-size: 1.95rem;
     letter-spacing: -0.6px;
   }
-
   .heroSubtext {
-    font-size: 1.02rem;
+    font-size: 1rem;
   }
-
+  .slogan {
+    gap: 10px;
+  }
+  .slogan p {
+    font-size: 1.35rem;
+  }
   .videoContainerWrapper {
     padding: 6px;
     border-radius: 16px;
   }
-
   .playButton {
     width: 62px;
     height: 62px;
     margin-bottom: 12px;
   }
-
   .playButton svg {
     width: 24px;
     height: 24px;
   }
-
   .videoLabel {
-    font-size: 1rem;
+    font-size: 0.96rem;
   }
-
-  .videoSubLabel {
-    font-size: 0.82rem;
-  }
-
-  .heroCtaBtn {
+  .heroCtaBtn,
+  .whatsappCtaBtn {
     width: 100%;
-    padding: 16px 24px;
-    font-size: 1.02rem;
   }
-
   .metricsGrid {
     grid-template-columns: 1fr 1fr;
     gap: 12px;
   }
-
-  .metricCard {
-    padding: 18px 12px;
-  }
-
   .metricValue {
-    font-size: 1.35rem;
+    font-size: 1.2rem;
   }
 }

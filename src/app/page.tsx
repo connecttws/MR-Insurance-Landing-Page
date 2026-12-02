@@ -3,53 +3,38 @@
 import { useState } from 'react';
 import Header from '../components/Header';
 import Hero from '../components/Hero';
+import RiskStrip from '../components/RiskStrip';
 import WhatWeCover from '../components/WhatWeCover';
+import HrTeams from '../components/HrTeams';
 import Process from '../components/Process';
-import WhyChoose from '../components/WhyChoose';
+import GettingStarted from '../components/GettingStarted';
 import Testimonials from '../components/Testimonials';
-import AboutPartners from '../components/AboutPartners';
 import FormSection from '../components/FormSection';
 import FAQ from '../components/FAQ';
+import ProductsSection from '../components/ProductsSection';
+import LegalSection from '../components/LegalSection';
 import Footer from '../components/Footer';
-import { COVERAGE_DATA, type CoverId } from '../data/insuranceData';
-import {
-  createInitialQuoteForm,
-  INITIAL_BLUEPRINT_SELECTION,
-  type QuoteFormState,
-} from '../utils/quoteLogic';
+import { type CoverId } from '../data/insuranceData';
+import { createInitialQuoteForm, type QuoteFormState } from '../utils/quoteLogic';
 
 export default function Home() {
-  const [quoteForm, setQuoteForm] = useState<QuoteFormState>(() =>
-    createInitialQuoteForm(INITIAL_BLUEPRINT_SELECTION)
-  );
+  const [quoteForm, setQuoteForm] = useState<QuoteFormState>(() => createInitialQuoteForm());
 
   const scrollToForm = () => {
-    const el = document.getElementById('apply-form');
+    const el = document.getElementById('quote');
     if (el) {
       el.scrollIntoView({ behavior: 'smooth' });
     }
   };
 
   const handleToggleCover = (coverId: CoverId) => {
-    const coverDef = COVERAGE_DATA.find((c) => c.id === coverId);
-    if (!coverDef) return;
-
     setQuoteForm((prev) => {
       const exists = prev.covers.includes(coverId);
-      if (exists) {
-        const optionSet = new Set(coverDef.options.map((o) => o.id));
-        return {
-          ...prev,
-          covers: prev.covers.filter((id) => id !== coverId),
-          selectedOptionIds: prev.selectedOptionIds.filter((id) => !optionSet.has(id)),
-        };
-      }
-      const defaults = coverDef.options.filter((o) => o.defaultSelected).map((o) => o.id);
-      const fallback = defaults.length > 0 ? defaults : [coverDef.options[0].id];
       return {
         ...prev,
-        covers: [...prev.covers, coverId],
-        selectedOptionIds: Array.from(new Set([...prev.selectedOptionIds, ...fallback])),
+        covers: exists
+          ? prev.covers.filter((id) => id !== coverId)
+          : [...prev.covers, coverId],
       };
     });
   };
@@ -58,17 +43,20 @@ export default function Home() {
     <main>
       <Header onQuoteClick={scrollToForm} />
       <Hero onOpenModal={scrollToForm} />
+      <RiskStrip />
       <WhatWeCover
         selectedCovers={quoteForm.covers}
         onToggleCover={handleToggleCover}
         onQuoteClick={scrollToForm}
       />
-      <Process onOpenModal={scrollToForm} />
-      <WhyChoose />
+      <HrTeams />
+      <Process />
+      <GettingStarted />
       <Testimonials />
-      <AboutPartners onOpenModal={scrollToForm} />
       <FormSection form={quoteForm} onChange={setQuoteForm} />
       <FAQ />
+      <ProductsSection onQuoteClick={scrollToForm} />
+      <LegalSection />
       <Footer />
     </main>
   );

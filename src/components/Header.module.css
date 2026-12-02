@@ -2,9 +2,9 @@
   position: sticky;
   top: 0;
   z-index: 100;
-  padding: 16px 0;
+  padding: 10px 0;
   border-bottom: 1px solid var(--primary-border);
-  background-color: rgba(255, 255, 255, 0.94);
+  background-color: rgba(255, 255, 255, 0.95);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   transition: all 0.3s ease;
@@ -17,27 +17,22 @@
   gap: 20px;
 }
 
-.logo {
-  font-size: 1.45rem;
-  font-weight: 800;
-  color: var(--primary);
-  font-family: var(--font-heading);
-  letter-spacing: -0.5px;
-  text-decoration: none;
+.logoLink {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
-  white-space: nowrap;
+  flex-shrink: 0;
 }
 
-.logoAccent {
-  color: var(--accent);
+.logoImg {
+  height: 62px;
+  width: auto;
+  display: block;
 }
 
 .navMenu {
   display: flex;
   align-items: center;
-  gap: 28px;
+  gap: 24px;
   list-style: none;
   margin: 0;
   padding: 0;
@@ -46,7 +41,7 @@
 .navLink {
   color: var(--text-main);
   font-weight: 600;
-  font-size: 0.95rem;
+  font-size: 0.94rem;
   text-decoration: none;
   transition: color 0.2s ease;
   position: relative;
@@ -59,8 +54,8 @@
 }
 
 .ctaBtn {
-  padding: 12px 24px;
-  font-size: 0.95rem;
+  padding: 11px 22px;
+  font-size: 0.94rem;
   font-weight: 600;
   white-space: nowrap;
 }
@@ -78,20 +73,17 @@
   display: none;
 }
 
-@media (max-width: 992px) {
+@media (max-width: 1024px) {
   .navMenu {
-    gap: 18px;
+    gap: 16px;
   }
-  .logo {
-    font-size: 1.25rem;
+  .logoImg {
+    height: 54px;
   }
 }
 
-@media (max-width: 860px) {
-  .navMenu {
-    display: none;
-  }
-
+@media (max-width: 880px) {
+  .navMenu,
   .ctaDesktop {
     display: none;
   }
@@ -112,19 +104,19 @@
     background: #ffffff;
     border-bottom: 1px solid var(--primary-border);
     box-shadow: var(--shadow-lg);
-    padding: 24px 20px;
-    gap: 16px;
-    animation: slideDown 0.3s ease forwards;
+    padding: 22px 20px;
+    gap: 14px;
+    animation: slideDown 0.25s ease forwards;
   }
 
   .mobileMenu .navLink {
-    font-size: 1.05rem;
+    font-size: 1.02rem;
     padding: 8px 0;
     border-bottom: 1px solid rgba(74, 20, 107, 0.08);
   }
 
   .mobileMenu .ctaBtn {
-    margin-top: 12px;
+    margin-top: 8px;
     width: 100%;
     text-align: center;
   }

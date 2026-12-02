@@ -1,25 +1,102 @@
 {
   "brand": {
     "name": "M R Insurance Solutions",
-    "heroTitle": "Free, Honest Insurance Advice for Your Business: Group Mediclaim, Marine and Fire",
-    "vslSlotLabel": "VSL Video: place the video here",
-    "heroSubtext": "Tell us about your business. We compare options from all leading insurers for your team, your stock and your godown or factory, and we stand by you at claim time. Free consultation on WhatsApp. No spam calls.",
-    "primaryCta": "Get My Free Business Insurance Quote",
-    "whatsapp": "97175 55964",
-    "email": "corporate.care@mrinsurancesolutions.in"
+    "logoPath": "/assets/logo.png",
+    "eyebrow": "Corporate & Business Insurance Advisory",
+    "heroTitlePrefix": "Insurance that protects your people, your goods and your premises:",
+    "heroTitleHighlight": "Group Mediclaim, Marine & Fire",
+    "heroSubtext": "We compare leading insurers, negotiate your renewal, handle endorsements, and stay with your team when a claim happens. Free, honest advice from a named advisor.",
+    "sloganFirst": "Insurance Made Simple.",
+    "sloganHighlight": "Claims Made Easy.",
+    "vslTitle": "Watch: how we protect your team, goods in transit and premises",
+    "vslBadge": "Video",
+    "primaryCta": "Get My Free Business Insurance Quote →",
+    "secondaryCta": "Chat on WhatsApp",
+    "ticks": [
+      "Expert advice",
+      "No spam calls",
+      "Plain-language shortlist"
+    ],
+    "whatsappDisplay": "97175 55964",
+    "whatsappDigits": "919717555964",
+    "callDisplay": "98999 36835",
+    "callHref": "tel:+919899936835",
+    "email": "corporate.care@mrinsurancesolutions.in",
+    "address": "15A, 3rd Floor, Pratap Nagar, Mayur Vihar Phase-1, Delhi-110091"
   },
-  "metrics": [
-    { "value": "17 Years", "label": "of insurance experience" },
-    { "value": "3 Covers", "label": "Group Mediclaim, Marine, Fire" },
-    { "value": "All Leading", "label": "insurers compared for you" },
-    { "value": "Free", "label": "consultation on WhatsApp" }
+  "navigation": [
+    { "label": "What We Cover", "href": "#cover" },
+    { "label": "For HR Teams", "href": "#hr" },
+    { "label": "How It Works", "href": "#how" },
+    { "label": "FAQ", "href": "#faq" },
+    { "label": "Products", "href": "#products" }
   ],
-  "coversTitle": "What We Cover for Your Business",
-  "coversSubtitle": "Three risks worry every business owner: the health of the team, the stock in the godown and the goods in transit. We help you cover all three in one place.",
-  "processTitle": "How It Works: 3 Simple Steps",
-  "whyTitle": "Why M R Insurance Solutions?",
-  "whySubtitle": "Built differently. Backed by 17 years of experience.",
-  "testimonialsTitle": "What Our Clients Say",
-  "partnersTitle": "Partnered with Leading Insurers",
-  "faqTitle": "Frequently Asked Questions"
+  "metrics": [
+    { "value": "19+ Years", "label": "of insurance experience" },
+    { "value": "Corporate Focus", "label": "from small firms to large teams" },
+    { "value": "Leading Insurers", "label": "compared side by side" },
+    { "value": "Named Advisor", "label": "one point of contact" }
+  ],
+  "riskStrip": {
+    "kicker": "One partner for your business risks",
+    "chips": [
+      "Group Mediclaim",
+      "Group Personal Accident",
+      "Group Term Life",
+      "Marine & STOP",
+      "Fire & Factory",
+      "Liability",
+      "Property"
+    ]
+  },
+  "coverSection": {
+    "kicker": "What we cover",
+    "title": "Three risks every business owner carries",
+    "subtitle": "The health of the team, the goods on the road and the stock in the godown. We handle all three in one place.",
+    "cta": "Get My Free Quote"
+  },
+  "hrSection": {
+    "kicker": "For HR, Finance and Admin teams",
+    "title": "Built for the way corporate teams work",
+    "subtitle": "Your employees should not have to chase anyone. We take the day-to-day insurance work off your desk."
+  },
+  "processSection": {
+    "kicker": "How it works",
+    "title": "From first message to claim support",
+    "subtitle": "A clear process with one point of contact."
+  },
+  "gettingStartedSection": {
+    "kicker": "Getting started",
+    "title": "What we need to prepare your comparison",
+    "subtitle": "A short list that helps us give you an accurate quote the first time."
+  },
+  "testimonialsSection": {
+    "kicker": "Client feedback",
+    "title": "What our clients say",
+    "subtitle": "Feedback from clients who trusted us with their coverage decisions."
+  },
+  "quoteSection": {
+    "kicker": "Expert advice · No spam calls",
+    "title": "Get My Free Business Insurance Quote",
+    "subtitle": "Tell us about your team, shipments or premises. We will send your shortlist directly on WhatsApp.",
+    "submitLabel": "Send on WhatsApp →",
+    "helperNote": "This opens WhatsApp with your details filled in. Nothing is sent until you press Send there."
+  },
+  "faqSection": {
+    "kicker": "FAQ",
+    "title": "Questions HR and finance heads ask us",
+    "subtitle": "Straight answers on process, fees, servicing and claims."
+  },
+  "productsSection": {
+    "kicker": "Our products",
+    "title": "Everything we offer",
+    "subtitle": "Business, employee benefit, health and motor insurance, all from one advisory desk.",
+    "cta": "Get a Quote for Any Product"
+  },
+  "legalSection": {
+    "privacyTitle": "Privacy Policy",
+    "privacyBody": "We collect only the details you enter in the form (name, business name, phone, location and notes) to respond to your request and prepare your insurance comparison. We contact you on WhatsApp, by call or by email about this request only. We share your details with an insurer or TPA only when you decide to proceed with a policy. We do not sell your data. To correct or delete your details, write to corporate.care@mrinsurancesolutions.in.",
+    "termsTitle": "Terms of Use",
+    "termsBody": "Information on this page is for general guidance and is not an offer of insurance. Premiums, coverage and claim approval are decided by the insurer as per the policy terms and conditions."
+  }
 }

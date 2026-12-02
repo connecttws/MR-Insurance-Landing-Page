@@ -1,18 +1,12 @@
 'use client';
 
 import { useState } from 'react';
+import { BRAND_CONTACT, NAV_ITEMS } from '../data/insuranceData';
 import styles from './Header.module.css';
 
 interface HeaderProps {
   onQuoteClick: () => void;
 }
-
-const NAV_ITEMS = [
-  { label: 'What We Cover', href: '#what-we-cover' },
-  { label: 'How It Works', href: '#how-it-works' },
-  { label: 'Why Us', href: '#why-us' },
-  { label: 'FAQ', href: '#faq' },
-];
 
 export default function Header({ onQuoteClick }: HeaderProps) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -25,11 +19,20 @@ export default function Header({ onQuoteClick }: HeaderProps) {
   return (
     <header className={styles.header}>
       <div className={`container ${styles.headerContainer}`}>
-        <a href="#top" className={styles.logo} onClick={() => setMobileMenuOpen(false)}>
-          M R <span className={styles.logoAccent}>Insurance Solutions</span>
+        <a
+          href="#top"
+          className={styles.logoLink}
+          aria-label={BRAND_CONTACT.brandName}
+          onClick={() => setMobileMenuOpen(false)}
+        >
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={BRAND_CONTACT.logoPath}
+            alt={BRAND_CONTACT.brandName}
+            className={styles.logoImg}
+          />
         </a>
 
-        {/* Desktop Nav */}
         <nav aria-label="Primary navigation">
           <ul className={styles.navMenu}>
             {NAV_ITEMS.map((item) => (
@@ -42,14 +45,12 @@ export default function Header({ onQuoteClick }: HeaderProps) {
           </ul>
         </nav>
 
-        {/* Desktop Right CTA */}
         <div className={styles.ctaDesktop}>
           <button type="button" onClick={handleQuoteClick} className={`btn-primary ${styles.ctaBtn}`}>
             Get Free Quote
           </button>
         </div>
 
-        {/* Mobile Hamburger Toggle */}
         <button
           type="button"
           className={styles.mobileToggle}
@@ -72,7 +73,6 @@ export default function Header({ onQuoteClick }: HeaderProps) {
         </button>
       </div>
 
-      {/* Mobile Menu Drawer */}
       {mobileMenuOpen && (
         <div className={styles.mobileMenu}>
           {NAV_ITEMS.map((item) => (
@@ -86,7 +86,7 @@ export default function Header({ onQuoteClick }: HeaderProps) {
             </a>
           ))}
           <button type="button" onClick={handleQuoteClick} className={`btn-primary ${styles.ctaBtn}`}>
-            Get My Free Business Insurance Quote
+            Get Free Quote
           </button>
         </div>
       )}
